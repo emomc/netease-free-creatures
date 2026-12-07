@@ -1,0 +1,18 @@
+{
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "mob.gazelle.hurt": {
+            "category": "neutral",
+            "sounds": [
+                {
+                    "name": "sounds/mob/gazelle/hurt_0",
+                    "volume": 1.0
+                },
+                {
+                    "name": "sounds/mob/gazelle/hurt_1",
+                    "volume": 1.0
+                }
+            ]
+        }
+    }
+}

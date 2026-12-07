@@ -1,0 +1,17 @@
+{
+    "entity_sounds": {
+        "entities": {
+            "emoemcmfshwkzh:gazelle": {
+                "volume": 1.0,
+                "pitch": [
+                    0.9,
+                    1.1
+                ],
+                "events": {
+                    "hurt": "mob.gazelle.hurt",
+                    "death": "mob.gazelle.hurt"
+                }
+            }
+        }
+    }
+}

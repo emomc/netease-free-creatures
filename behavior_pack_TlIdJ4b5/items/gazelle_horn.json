@@ -1,0 +1,20 @@
+{
+    "format_version": "1.20.0",
+    "minecraft:item": {
+        "description": {
+            "identifier": "emoemcmfshwkzh:gazelle_horn",
+            "menu_category": {
+                "category": "items"
+            }
+        },
+        "components": {
+            "minecraft:icon": {
+                "texture": "gazelle_horn"
+            },
+            "minecraft:display_name": {
+                "value": "item.emoemcmfshwkzh:gazelle_horn.name"
+            },
+            "minecraft:max_stack_size": 64
+        }
+    }
+}

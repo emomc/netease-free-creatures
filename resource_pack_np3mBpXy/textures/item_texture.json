@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "free_expansion_creatures",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "gazelle_horn": {
+            "textures": "textures/items/gazelle_horn"
+        }
+    }
+}

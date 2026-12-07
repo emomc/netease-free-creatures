@@ -1,0 +1,45 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "emoemcmfshwkzh:gazelle",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/entity/gazelle"
+            },
+            "geometry": {
+                "default": "geometry.gazelle"
+            },
+            "animations": {
+                "look_at_target": "animation.gazelle.look_at_target",
+                "idle": "animation.gazelle.idle",
+                "walk": "animation.gazelle.walk",
+                "run": "animation.gazelle.run",
+                "baby": "animation.gazelle.baby",
+                "locomotion": "controller.animation.gazelle.locomotion"
+            },
+            "scripts": {
+                "animate": [
+                    "look_at_target",
+                    "locomotion",
+                    {
+                        "baby": "query.is_baby"
+                    }
+                ]
+            },
+            "render_controllers": [
+                "controller.render.gazelle"
+            ],
+            "spawn_egg": {
+                "base_color": "#B98252",
+                "overlay_color": "#332015"
+            },
+            "sound_effects": {
+                "hurt": "mob.gazelle.hurt",
+                "death": "mob.gazelle.hurt"
+            }
+        }
+    }
+}

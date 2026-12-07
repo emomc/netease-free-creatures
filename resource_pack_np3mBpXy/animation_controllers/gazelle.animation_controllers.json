@@ -1,0 +1,46 @@
+{
+    "format_version": "1.10.0",
+    "animation_controllers": {
+        "controller.animation.gazelle.locomotion": {
+            "initial_state": "idle",
+            "states": {
+                "idle": {
+                    "animations": [
+                        "idle"
+                    ],
+                    "transitions": [
+                        {
+                            "walking": "query.modified_move_speed > 0.05"
+                        }
+                    ],
+                    "blend_transition": 0.2
+                },
+                "walking": {
+                    "animations": [
+                        "walk"
+                    ],
+                    "transitions": [
+                        {
+                            "running": "query.modified_move_speed > 0.35"
+                        },
+                        {
+                            "idle": "query.modified_move_speed <= 0.05"
+                        }
+                    ],
+                    "blend_transition": 0.15
+                },
+                "running": {
+                    "animations": [
+                        "run"
+                    ],
+                    "transitions": [
+                        {
+                            "walking": "query.modified_move_speed <= 0.35"
+                        }
+                    ],
+                    "blend_transition": 0.1
+                }
+            }
+        }
+    }
+}
